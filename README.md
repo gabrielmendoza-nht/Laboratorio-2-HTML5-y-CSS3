@@ -1,5 +1,5 @@
 # Laboratorio 2 — HTML5 y CSS3
-
+# Estudiante: Gabriel Mendoza 8-1038-1624
 Colección de ejercicios prácticos que exploran distintas capacidades de **HTML5** y **CSS3**: maquetación de tablas, metadatos, secciones semánticas y selectores CSS. Los archivos están escritos con extensión `.php` porque incluyen fragmentos mínimos de PHP (por ejemplo, `date("Y")` para el año dinámico en el pie de página), aunque el contenido principal es HTML/CSS.
 
 ## 📂 Contenido del repositorio
